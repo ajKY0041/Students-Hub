@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Study Hub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>📘 Student Study Hub</h1>
+
+  <div id="auth">
+    <h2>Login / Register</h2>
+    <input type="text" id="username" placeholder="Username" required>
+    <input type="password" id="password" placeholder="Password" required>
+    <button onclick="register()">Register</button>
+    <button onclick="login()">Login</button>
+    <p id="authMsg"></p>
+  </div>
+
+  <div id="uploadSection" style="display:none;">
+    <h2>Upload Exam Paper (PDF)</h2>
+    <form id="uploadForm">
+      <input type="file" id="fileInput" accept="application/pdf" required>
+      <button type="submit">Upload</button>
+    </form>
+  </div>
+
+  <h2>Available Papers</h2>
+  <button onclick="getPapers()">Refresh List</button>
+  <ul id="papers"></ul>
+
+  <script src="script.js"></script>
+</body>
+</html>
